@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandwich Box Bijeljina | Kuća najboljih sendviča u gradu</title>
+<meta name="description" content="Sandwich Box Bijeljina — sveži sendviči, tortilje, salate i pomfrit. Pozovi i naruči: 065 911 271. Zmaj Jovina 5-38, Bijeljina.">
+<meta name="keywords" content="sandwich box bijeljina, sendviči bijeljina, dostava hrane bijeljina, brza hrana bijeljina, glovo bijeljina">
+<meta name="author" content="Sandwich Box Bijeljina">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant.menu">
+<meta property="og:title" content="Sandwich Box Bijeljina | Kuća najboljih sendviča u gradu">
+<meta property="og:description" content="Sveži sendviči, tortilje i salate u centru Bijeljine. Pozovi i naruči: 065 911 271.">
+<meta property="og:image" content="https://glovo.dhmedia.io/image/stores-glovo/stores/b8531f29c89321674e24faf7ffdaafb7ecebc9d94d7ef24a740e2100e1afd77b?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaWxsIiwid2lkdGgiOjEyODAsImhlaWdodCI6NDAwfX1d">
+<meta property="og:locale" content="bs_BA">
+
+<!-- Zvanični logo preuzet sa Glovo prodajne stranice restorana (javno dostupan CDN link, isti logo koji koriste na svom zvaničnom nalogu). Vidi NAPOMENE.md za detalje/rizik hotlinkinga. -->
+<link rel="icon" href="https://glovo.dhmedia.io/image/customer-assets-glovo/store_logos/e15991bc931d39f61985deb7f7f566d28ec3c19d32930e010d8a8bcb73f42ca8?t=W3sicmVzaXplIjp7IndpZHRoIjoyNTYsImhlaWdodCI6MjU2fX1d">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- JSON-LD strukturisani podaci za SEO. PLACEHOLDER: radno vreme i email nisu potvrđeni javno, treba ih potvrditi sa vlasnikom. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FastFoodRestaurant",
+  "name": "Sandwich Box",
+  "image": "https://glovo.dhmedia.io/image/customer-assets-glovo/store_logos/e15991bc931d39f61985deb7f7f566d28ec3c19d32930e010d8a8bcb73f42ca8?t=W3sicmVzaXplIjp7IndpZHRoIjoyNTYsImhlaWdodCI6MjU2fX1d",
+  "servesCuisine": "Sendviči, brza hrana",
+  "priceRange": "4-14 KM",
+  "telephone": "+38765911271",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Zmaj Jovina 5-38",
+    "addressLocality": "Bijeljina",
+    "postalCode": "76300",
+    "addressCountry": "BA"
+  },
+  "sameAs": ["https://www.instagram.com/sandwichbox.bn/"]
+}
+</script>
+
+<style>
+  :root{
+    --bg:#faf3e8;
+    --bg-soft:#f3e6d3;
+    --ink:#241a15;
+    --ink-soft:#5c4c3f;
+    --brand:#c0392b;
+    --brand-dark:#8f2a20;
+    --accent:#e0a83a;
+    --accent-soft:#f6ead9;
+    --green:#4a7c59;
+    --radius:16px;
+    --shadow:0 12px 30px -14px rgba(36,26,21,0.35);
+    --maxw:1180px;
+    --ff-head:'Fraunces', Georgia, serif;
+    --ff-body:'Inter', system-ui, sans-serif;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--ff-body);
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+  section{padding:96px 0;}
+  h1,h2,h3,h4{font-family:var(--ff-head);line-height:1.15;font-weight:700;}
+  .eyebrow{
+    display:inline-block;font-size:0.78rem;letter-spacing:0.14em;text-transform:uppercase;
+    color:var(--brand);font-weight:700;margin-bottom:4px;
+  }
+  .eyebrow::after{
+    content:'';display:block;width:64px;height:8px;margin-top:6px;
+    background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 70 8'%3E%3Cpath d='M2 5 Q10 1 18 5 T34 5 T50 5 T68 5' stroke='%23e0a83a' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center/contain;
+  }
+  .specials .eyebrow::after,.location .eyebrow::after{opacity:0.9;}
+  .section-title{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px;color:var(--ink);}
+  .section-sub{color:var(--ink-soft);max-width:600px;font-size:1.05rem;margin-bottom:48px;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:100px;
+    font-weight:700;font-size:0.95rem;cursor:pointer;border:2px solid transparent;transition:all .25s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px -10px rgba(192,57,43,0.6);}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+  .btn-outline{border-color:var(--ink);color:var(--ink);background:transparent;}
+  .btn-outline:hover{background:var(--ink);color:#fff;}
+  .btn-light{background:#fff;color:var(--ink);}
+  .btn-light:hover{background:var(--accent-soft);transform:translateY(-2px);}
+
+  /* reveal animation */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* HEADER */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    background:rgba(250,243,232,0.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(36,26,21,0.06);
+    transition:box-shadow .3s ease;
+  }
+  header.scrolled{box-shadow:0 8px 24px -18px rgba(0,0,0,0.4);}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:var(--maxw);margin:0 auto;}
+  .logo{display:flex;align-items:center;gap:10px;font-family:var(--ff-head);font-weight:800;font-size:1.3rem;}
+  .logo-img{
+    width:42px;height:42px;border-radius:12px;object-fit:cover;
+    box-shadow:0 6px 14px -6px rgba(192,57,43,0.5);
+  }
+  .nav-links{display:flex;gap:32px;align-items:center;}
+  .nav-links a{font-weight:600;font-size:0.95rem;color:var(--ink-soft);transition:color .2s ease;position:relative;}
+  .nav-links a:hover{color:var(--brand);}
+  .nav-cta{display:flex;align-items:center;gap:14px;}
+  .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:8px;}
+  .hamburger span{width:24px;height:2px;background:var(--ink);border-radius:2px;transition:.3s;}
+  .nav-cta .btn span.show-mobile-only{display:none;}
+
+  /* HERO */
+  .hero{
+    position:relative;min-height:100vh;min-height:100dvh;display:flex;align-items:center;color:#fff;
+    background:linear-gradient(rgba(15,10,8,0.55),rgba(15,10,8,0.8)),url('https://glovo.dhmedia.io/image/stores-glovo/stores/b8531f29c89321674e24faf7ffdaafb7ecebc9d94d7ef24a740e2100e1afd77b?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaWxsIiwid2lkdGgiOjEyODAsImhlaWdodCI6NDAwfX1d') center 30%/cover no-repeat;
+  }
+  .hero-content{max-width:640px;padding-top:80px;}
+  .hero .eyebrow{color:var(--accent);}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.2rem);margin-bottom:20px;}
+  .hero h1 em{color:var(--accent);font-style:normal;}
+  .hero p{font-size:1.15rem;color:#f1e6d8;margin-bottom:34px;max-width:520px;}
+  .hero-actions{display:flex;gap:16px;flex-wrap:wrap;}
+  .hero-stats{display:flex;gap:36px;margin-top:56px;flex-wrap:wrap;}
+  .hero-stat b{display:block;font-family:var(--ff-head);font-size:1.8rem;color:var(--accent);}
+  .hero-stat span{font-size:0.85rem;color:#e7d9c8;}
+  .scroll-cue{
+    position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+    color:#f1e6d8;font-size:0.8rem;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:0.8;
+  }
+  .scroll-cue .dot{width:1px;height:34px;background:#f1e6d8;animation:scrollpulse 1.8s infinite;}
+  @keyframes scrollpulse{0%{opacity:0.2;}50%{opacity:1;}100%{opacity:0.2;}}
+
+  /* MENU */
+  .menu{background:var(--bg);position:relative;}
+  .menu-tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:44px;}
+  .menu-tab{
+    padding:10px 20px;border-radius:100px;border:2px solid var(--bg-soft);background:#fff;font-weight:700;
+    font-size:0.88rem;cursor:pointer;color:var(--ink-soft);transition:all .2s ease;
+  }
+  .menu-tab.active,.menu-tab:hover{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:30px 26px;}
+  .menu-card{
+    position:relative;background:linear-gradient(175deg,#fffdfa,#fbf1e2);
+    border-radius:26px 26px 18px 18px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;transition:transform .35s ease, box-shadow .35s ease;
+  }
+  .menu-card:nth-child(3n+1){transform:rotate(-0.6deg);}
+  .menu-card:nth-child(3n+2){transform:rotate(0.5deg);}
+  .menu-card:nth-child(3n+3){transform:rotate(-0.3deg);}
+  .menu-card:hover{transform:translateY(-6px) rotate(0deg);box-shadow:0 22px 36px -16px rgba(36,26,21,0.4);}
+  .menu-card .img-wrap{position:relative;padding:10px 10px 0;}
+  .menu-card .img-wrap img{
+    width:100%;height:196px;object-fit:cover;border-radius:20px;display:block;transition:transform .5s ease;
+  }
+  .menu-card:hover .img-wrap img{transform:scale(1.05);}
+  .badge{
+    position:absolute;top:22px;left:22px;padding:5px 12px;border-radius:100px;font-size:0.7rem;font-weight:800;
+    text-transform:uppercase;letter-spacing:0.04em;color:#fff;box-shadow:0 4px 10px -3px rgba(0,0,0,0.4);
+  }
+  .badge.best{background:var(--brand);}
+  .badge.new{background:var(--green);}
+  .price-tag{
+    position:absolute;top:196px;right:26px;transform:translateY(-50%);
+    width:60px;height:60px;border-radius:50%;background:var(--brand);color:#fff;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+    font-family:var(--ff-head);font-weight:800;font-size:0.92rem;text-align:center;
+    border:4px solid #fffdfa;box-shadow:0 8px 16px -6px rgba(192,57,43,0.55);
+  }
+  .price-tag small{font-size:0.52rem;font-weight:700;letter-spacing:0.04em;opacity:0.85;margin-top:1px;}
+  .price-tag.range{font-size:0.62rem;line-height:1.05;}
+  .menu-card-body{padding:28px 22px 24px;display:flex;flex-direction:column;flex:1;}
+  .menu-card-body h4{font-size:1.15rem;margin-bottom:6px;padding-right:56px;}
+  .menu-card-body p{font-size:0.9rem;color:var(--ink-soft);flex:1;}
+
+  /* WAVE DIVIDERS — organski prelaz između sekcija umjesto oštre linije */
+  .wave-divider{position:absolute;top:0;left:0;width:100%;height:56px;transform:translateY(-99%);pointer-events:none;line-height:0;}
+  .wave-divider svg{display:block;width:100%;height:100%;}
+
+  /* SPECIALS */
+  .specials{background:var(--ink);color:#fff;position:relative;}
+  .specials .section-sub{color:#cbb9a8;}
+  .special-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;}
+  .special-card{
+    background:#2f231c;border-radius:var(--radius);padding:26px;border:1px solid rgba(255,255,255,0.08);
+    transition:transform .3s ease;
+  }
+  .special-card:hover{transform:translateY(-6px);border-color:var(--accent);}
+  .special-card .tag{color:var(--accent);font-weight:800;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;}
+  .special-card h4{font-size:1.3rem;margin:10px 0 8px;}
+  .special-card p{color:#cbb9a8;font-size:0.92rem;margin-bottom:18px;}
+  .special-price{font-family:var(--ff-head);font-size:1.7rem;color:#fff;}
+  .special-price span{font-size:0.9rem;color:#cbb9a8;font-family:var(--ff-body);font-weight:500;}
+
+  /* ABOUT */
+  .about{background:var(--bg-soft);position:relative;}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+  .about-imgs{position:relative;height:440px;}
+  .about-imgs img{position:absolute;border-radius:var(--radius);box-shadow:var(--shadow);object-fit:cover;}
+  .about-imgs .img-a{width:70%;height:78%;top:0;left:0;}
+  .about-imgs .img-b{width:52%;height:52%;bottom:0;right:0;border:6px solid var(--bg-soft);}
+  .about-text p{color:var(--ink-soft);margin-bottom:18px;font-size:1.02rem;}
+  .about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;}
+  .about-stat{background:#fff;border-radius:12px;padding:18px 12px;text-align:center;box-shadow:var(--shadow);}
+  .about-stat b{display:block;font-family:var(--ff-head);font-size:1.6rem;color:var(--brand);}
+  .about-stat span{font-size:0.78rem;color:var(--ink-soft);}
+
+  /* TEAM */
+  .team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;}
+  .team-card{background:#fff;border-radius:var(--radius);padding:30px 24px;text-align:center;box-shadow:var(--shadow);transition:transform .3s ease;}
+  .team-card:hover{transform:translateY(-6px);}
+  .avatar{
+    width:96px;height:96px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;
+    font-family:var(--ff-head);font-size:1.7rem;font-weight:700;color:#fff;background:linear-gradient(145deg,var(--brand),var(--accent));
+  }
+  .team-card h4{font-size:1.1rem;margin-bottom:4px;}
+  .team-role{color:var(--brand);font-weight:700;font-size:0.82rem;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:12px;}
+  .team-card p{font-size:0.88rem;color:var(--ink-soft);}
+
+  /* GALLERY */
+  .gallery{background:var(--bg-soft);}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:14px;}
+  .gallery-grid a{border-radius:12px;overflow:hidden;position:relative;display:block;}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .gallery-grid a:hover img{transform:scale(1.1);}
+  .gallery-grid .g1{grid-column:span 2;grid-row:span 2;}
+  .gallery-grid .g4{grid-column:span 2;}
+
+  /* REVIEWS */
+  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;}
+  .review-card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);}
+  .stars{color:var(--accent);letter-spacing:2px;margin-bottom:14px;font-size:1.1rem;}
+  .review-card p{color:var(--ink-soft);font-size:0.96rem;margin-bottom:18px;font-style:italic;}
+  .reviewer{display:flex;align-items:center;gap:12px;}
+  .reviewer .avatar{width:42px;height:42px;font-size:0.95rem;margin:0;}
+  .reviewer b{display:block;font-size:0.9rem;}
+  .reviewer span{font-size:0.78rem;color:var(--ink-soft);}
+
+  /* LOCATION */
+  .location{background:var(--ink);color:#fff;position:relative;}
+  .location .section-sub{color:#cbb9a8;}
+  .loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch;}
+  .loc-info{display:flex;flex-direction:column;gap:22px;}
+  .loc-item{display:flex;gap:16px;align-items:flex-start;}
+  .loc-icon{
+    width:44px;height:44px;border-radius:12px;background:rgba(224,168,58,0.15);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.2rem;
+  }
+  .loc-item h4{font-size:1.02rem;margin-bottom:4px;}
+  .loc-item p{color:#cbb9a8;font-size:0.92rem;}
+  .loc-item p em{color:var(--accent);font-style:normal;font-weight:600;}
+  .map-embed{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-height:360px;border:0;width:100%;}
+
+  /* CONTACT */
+  .contact{position:relative;}
+  .contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .contact-card{
+    display:flex;align-items:center;gap:16px;background:#fff;border-radius:14px;padding:18px 20px;box-shadow:var(--shadow);
+    transition:transform .2s ease;
+  }
+  .contact-card:hover{transform:translateX(6px);}
+  .contact-card .loc-icon{background:var(--accent-soft);color:var(--brand);}
+  .contact-card b{display:block;font-size:0.95rem;}
+  .contact-card span{font-size:0.85rem;color:var(--ink-soft);}
+
+  /* FOOTER */
+  footer{background:#1a1310;color:#cbb9a8;padding:70px 0 24px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:40px;margin-bottom:50px;}
+  .footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:var(--ff-head);font-weight:800;font-size:1.2rem;margin-bottom:14px;}
+  .footer-col h4{color:#fff;font-size:0.95rem;margin-bottom:16px;}
+  .footer-col ul li{margin-bottom:10px;font-size:0.9rem;}
+  .footer-col ul li a:hover{color:var(--accent);}
+  .footer-social{display:flex;gap:10px;margin-top:16px;}
+  .footer-social a{
+    width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,0.08);display:flex;align-items:center;
+    justify-content:center;transition:.2s;
+  }
+  .footer-social a:hover{background:var(--brand);}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:0.82rem;}
+
+  /* CALL FLOAT */
+  .call-float{
+    position:fixed;bottom:24px;right:24px;z-index:900;width:60px;height:60px;border-radius:50%;
+    background:var(--brand);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(0,0,0,0.5);
+    transition:transform .25s ease;
+  }
+  .call-float:hover{transform:scale(1.1);}
+
+  @media(max-width:960px){
+    .about-grid,.loc-grid{grid-template-columns:1fr;}
+    .about-imgs{height:320px;margin-bottom:20px;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .gallery-grid .g1{grid-column:span 2;grid-row:span 1;height:260px;}
+  }
+  @media(max-width:760px){
+    section{padding:64px 0;}
+    .nav-links{
+      position:fixed;top:70px;left:0;right:0;background:var(--bg);flex-direction:column;padding:24px;gap:20px;
+      box-shadow:0 14px 24px -14px rgba(0,0,0,0.3);transform:translateY(-130%);opacity:0;transition:.3s ease;
+    }
+    .nav-links.open{transform:translateY(0);opacity:1;}
+    .hamburger{display:flex;}
+    .nav-cta .btn span.hide-mobile{display:none;}
+    .nav-cta .btn span.show-mobile-only{display:inline;}
+    .footer-grid{grid-template-columns:1fr;gap:30px;}
+    .hero-stats{gap:24px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="site-header">
+  <div class="nav">
+    <a href="#top" class="logo">
+      <img class="logo-img" src="https://glovo.dhmedia.io/image/customer-assets-glovo/store_logos/e15991bc931d39f61985deb7f7f566d28ec3c19d32930e010d8a8bcb73f42ca8?t=W3sicmVzaXplIjp7IndpZHRoIjoyNTYsImhlaWdodCI6MjU2fX1d" alt="Sandwich Box logo">
+      Sandwich Box
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#top">Početak</a>
+      <a href="#meni">Meni</a>
+      <a href="#o-nama">O nama</a>
+      <a href="#tim">Tim</a>
+      <a href="#lokacija">Lokacija</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="tel:+38765911271">
+        <span class="hide-mobile">Pozovi i naruči</span><span class="show-mobile-only">Pozovi</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Meni">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-content">
+    <span class="eyebrow">Bijeljina • Zmaj Jovina 5</span>
+    <h1>Kuća <em>najboljih sendviča</em> u gradu</h1>
+    <p>Sveže pečen hljeb, kvalitetni sastojci i sosovi pravljeni po sopstvenom receptu — svaki sendvič se pravi tek kad ga naručiš.</p>
+    <div class="hero-actions">
+      <a href="#meni" class="btn btn-primary">Pogledaj meni</a>
+      <a href="tel:+38765911271" class="btn btn-light">📞 Pozovi i naruči</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><b>20+</b><span>stavki na meniju</span></div>
+      <div class="hero-stat"><b>2000+</b><span>pratilaca na Instagramu</span></div>
+      <div class="hero-stat"><b>99%</b><span>pozitivnih ocjena na Glovu</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue"><span>Skroluj</span><span class="dot"></span></div>
+</section>
+
+<!-- ================= MENU ================= -->
+<section class="menu" id="meni">
+  <div class="wrap">
+    <span class="eyebrow reveal">Naš meni</span>
+    <h2 class="section-title reveal">Svježe pripremljeno, za svakoga po nešto</h2>
+    <p class="section-sub reveal">Cijene i sastojci iz zvaničnog menija. Filtriraj po kategoriji.</p>
+
+    <div class="menu-tabs reveal">
+      <button class="menu-tab active" data-filter="all">Sve</button>
+      <button class="menu-tab" data-filter="best">Bestseleri</button>
+      <button class="menu-tab" data-filter="sendvici">Sendviči</button>
+      <button class="menu-tab" data-filter="tortilje">Tortilje</button>
+      <button class="menu-tab" data-filter="salate">Salate</button>
+      <button class="menu-tab" data-filter="pomfrit">Pomfrit</button>
+      <button class="menu-tab" data-filter="slatko">Slatki sendviči</button>
+      <button class="menu-tab" data-filter="posno">Posno</button>
+      <button class="menu-tab" data-filter="pica">Piće</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <!-- BESTSELLERI -->
+      <div class="menu-card reveal" data-cat="best sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217164/e6a909be-3558-420c-94c8-3753617320c7.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Ljuto pile sendvič">
+          <span class="badge best">Bestseller</span>
+        </div>
+        <div class="price-tag">9.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Ljuto pile sendvič</h4>
+          <p>Piletina kockice, kačkavalj, ljuti sos, Heinz BBQ, čedar.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="best tortilje">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217159/cff30788-f22d-4678-857d-420a1f70424d.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Ljuto Pile Tortilja">
+          <span class="badge best">Bestseller</span>
+        </div>
+        <div class="price-tag">9.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Ljuto Pile Tortilja</h4>
+          <p>Ista ljuta pileća punjenja, umotana u mekanu tortilju.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="best tortilje">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/product/41914824135/79365542-d391-4c7a-a0a2-5d0eb032d6df.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Pileća Tortilja">
+          <span class="badge best">Bestseller</span>
+        </div>
+        <div class="price-tag">9.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Pileća Tortilja</h4>
+          <p>Punjena piletinom, svježim povrćem i domaćim sosom.</p>
+        </div>
+      </div>
+
+      <!-- SENDVIČI -->
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217166/d41039b1-9a6d-42c1-8eac-65b8758e85a3.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Čvarkov sendvič">
+        </div>
+        <div class="price-tag">10.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Čvarkov sendvič</h4>
+          <p>Bogat, hranljiv sendvič sa čvarcima i domaćim sosom.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217161/8d903c7b-f8cc-405c-ba6a-0baf4f731d5d.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Cezar sendvič">
+        </div>
+        <div class="price-tag">9.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Cezar sendvič</h4>
+          <p>Piletina, slanina, zelena salata, parmezan, cezar sos, kroutoni.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217162/2a1f228d-c674-4cf7-ba4d-f5a5927bc8cc.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Lukin sendvič">
+        </div>
+        <div class="price-tag">8.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Lukin sendvič</h4>
+          <p>Autorski sendvič po receptu vlasnika Luke — potpis kuće.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217160/8febbfda-0c4a-4f00-87b4-35cbe2116a17.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Specijal sendvič">
+        </div>
+        <div class="price-tag">8.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Specijal sendvič</h4>
+          <p>Kombinacija najboljih sastojaka iz naše kuhinje.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/product/41914836094/f7ab31f6-3180-414f-944d-6582484a1a9d.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Fungi sendvič">
+        </div>
+        <div class="price-tag">8.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Fungi sendvič</h4>
+          <p>Tuna, posni sir, gljive, kiseli krastavci.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217165/38ce7b3d-5c9a-499f-8627-271795d73dd6.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Dački sendvič">
+        </div>
+        <div class="price-tag">7.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Dački sendvič</h4>
+          <p>Klasičan i jednostavan, uvijek dobar izbor.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="sendvici">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217161/8d903c7b-f8cc-405c-ba6a-0baf4f731d5d.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Tuna sendvič">
+        </div>
+        <div class="price-tag">7.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Tuna sendvič</h4>
+          <p>Svježa tuna salata sa povrćem u mekom hljebu.</p>
+        </div>
+      </div>
+
+      <!-- SALATE -->
+      <div class="menu-card reveal" data-cat="salate">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=75" alt="Box Salata">
+        </div>
+        <div class="price-tag">9.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Box Salata</h4>
+          <p>Piletina, kobasica, zelena salata, šargarepa, kukuruz, jaje, sos, kroutoni.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="salate">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1595475207225-428b62bda831?w=600&q=75" alt="Cezar Salata">
+        </div>
+        <div class="price-tag">8.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Cezar Salata</h4>
+          <p>Piletina, slanina, zelena salata, parmezan, sos, kroutoni.</p>
+        </div>
+      </div>
+
+      <!-- POMFRIT -->
+      <div class="menu-card reveal" data-cat="pomfrit">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600&q=75" alt="Pomfrit i parmezan">
+        </div>
+        <div class="price-tag">6.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Pomfrit i parmezan 200g</h4>
+          <p>Hrskavi pomfrit posut parmezanom.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="pomfrit">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1585109649139-366815a0d713?w=600&q=75" alt="Obični pomfrit">
+        </div>
+        <div class="price-tag">4.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Obični pomfrit 200g</h4>
+          <p>Zlatno-hrskavi pomfrit, klasika uz svaki sendvič.</p>
+        </div>
+      </div>
+
+      <!-- SLATKI SENDVIČI -->
+      <div class="menu-card reveal" data-cat="slatko new">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/016606ec-0e73-4895-b77d-06440b37e760.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Nutela višnja sendvič">
+        </div>
+        <div class="price-tag">5.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Nutela-višnja sendvič</h4>
+          <p>Slatki sendvič sa nutelom i višnjama.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="slatko">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/72135214-8549-4e64-90b8-0864b3b09e87.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Nutela malina sendvič">
+        </div>
+        <div class="price-tag">5.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Nutela-malina sendvič</h4>
+          <p>Slatki sendvič sa nutelom i svježim malinama.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="slatko">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/9797ffa3-9737-48f7-a292-813fdcb96096.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Nutela plazma sendvič">
+        </div>
+        <div class="price-tag">5.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Nutela-plazma sendvič</h4>
+          <p>Nutela i mrvljena plazma keks — dječija omiljena slatka poslastica.</p>
+        </div>
+      </div>
+
+      <!-- POSNO -->
+      <div class="menu-card reveal" data-cat="posno tortilje">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217165/38ce7b3d-5c9a-499f-8627-271795d73dd6.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Posna Tuna Tortilja">
+        </div>
+        <div class="price-tag">8.00<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Posna Tuna Tortilja</h4>
+          <p>Tortilja punjena tunom i svježim povrćem, bez mesa i mliječnih proizvoda.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="posno slatko">
+        <div class="img-wrap">
+          <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/72135214-8549-4e64-90b8-0864b3b09e87.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NDAwLCJoZWlnaHQiOjQwMH19XQ==" alt="Posni Slatki Sendvič">
+        </div>
+        <div class="price-tag range">4.00–<br>4.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Posni Slatki Sendvič</h4>
+          <p>Slatka varijanta bez mliječnih sastojaka.</p>
+        </div>
+      </div>
+
+      <!-- PIĆA -->
+      <div class="menu-card reveal" data-cat="pica">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=600&q=75" alt="Gazirani sok">
+        </div>
+        <div class="price-tag range">2.50–<br>3.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Coca-Cola / gazirani sok</h4>
+          <p>Hladno osvježenje uz tvoj sendvič.</p>
+        </div>
+      </div>
+      <div class="menu-card reveal" data-cat="pica">
+        <div class="img-wrap">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=75" alt="Voda i negazirani sok">
+        </div>
+        <div class="price-tag range">2.00–<br>2.50<small>KM</small></div>
+        <div class="menu-card-body">
+          <h4>Voda / negazirani sok / mineralna</h4>
+          <p>Bezalkoholna pića za uz obrok.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPECIALS ================= -->
+<section class="specials" id="ponude">
+  <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1200 56" preserveAspectRatio="none"><path d="M0,28 C300,56 900,0 1200,28 L1200,56 L0,56 Z" fill="#241a15"/></svg></div>
+  <div class="wrap">
+    <span class="eyebrow reveal">Specijalne ponude</span>
+    <h2 class="section-title reveal" style="color:#fff;">Combo paketi — sendvič + Coca-Cola</h2>
+    <p class="section-sub reveal">Kompletan obrok po fiksnoj cijeni. <!-- PLACEHOLDER: ako postoje dodatni popusti (npr. "prije/sada" cijena), unijeti ih ovdje kad ih vlasnik potvrdi. --></p>
+    <div class="special-grid">
+      <div class="special-card reveal">
+        <span class="tag">Combo 1</span>
+        <h4>Ljuto pile sendvič + Cola</h4>
+        <p>Naš najtraženiji sendvič uz hladnu Coca-Colu 0.25l.</p>
+        <div class="special-price">12.50 KM</div>
+      </div>
+      <div class="special-card reveal">
+        <span class="tag">Combo 2</span>
+        <h4>Specijal sendvič + Cola</h4>
+        <p>Kućna specijalna kombinacija uz Coca-Colu.</p>
+        <div class="special-price">12.50 KM</div>
+      </div>
+      <div class="special-card reveal">
+        <span class="tag">Combo 3</span>
+        <h4>Čvarkov sendvič + Cola</h4>
+        <p>Za prave gurmane — bogat i sit obrok.</p>
+        <div class="special-price">13.50 KM</div>
+      </div>
+      <div class="special-card reveal">
+        <span class="tag">Combo 4</span>
+        <h4>Cezar sendvič + Cola</h4>
+        <p>Lagano i ukusno, uz omiljeno osvježenje.</p>
+        <div class="special-price">12.50 KM</div>
+      </div>
+      <div class="special-card reveal">
+        <span class="tag">Combo 5</span>
+        <h4>Lukin sendvič + Cola</h4>
+        <p>Potpis kuće, sad i u paketu.</p>
+        <div class="special-price">12.00 KM</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= O NAMA ================= -->
+<section class="about" id="o-nama">
+  <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1200 56" preserveAspectRatio="none"><path d="M0,28 C300,0 900,56 1200,28 L1200,56 L0,56 Z" fill="#f3e6d3"/></svg></div>
+  <div class="wrap about-grid">
+    <div class="about-imgs">
+      <img class="img-a reveal" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=75" alt="Enterijer restorana">
+      <img class="img-b reveal" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&q=75" alt="Svježi hljeb">
+    </div>
+    <div class="about-text">
+      <span class="eyebrow reveal">O nama</span>
+      <h2 class="section-title reveal">Kuća najboljih sendviča u gradu</h2>
+      <!-- PLACEHOLDER: tekst ispod je sastavljen na osnovu javno dostupnih podataka (Instagram bio, Glovo). Zamijeniti/doraditi sa zvaničnom pričom kad je vlasnik dostavi. -->
+      <p class="reveal">Sandwich Box je otvoren u Bijeljini početkom 2025. godine sa jasnom idejom — praviti sendviče koje ćeš pamtiti. Svaki sendvič, tortilja i salata rade se svježe, tek nakon što stigne porudžbina, od kvalitetnih sastojaka i domaćih sosova.</p>
+      <p class="reveal">Nalazimo se u ulici Zmaj Jovina, u samom centru grada, a hranu možete poručiti i putem Glovo dostave uz ocjenu od 99% pozitivnih iskustava kupaca.</p>
+      <div class="about-stats reveal">
+        <div class="about-stat"><b>2025.</b><span>godina osnivanja</span></div>
+        <div class="about-stat"><b>20+</b><span>stavki na meniju</span></div>
+        <div class="about-stat"><b>99%</b><span>pozitivnih ocjena (Glovo)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIM ================= -->
+<section class="team" id="tim">
+  <div class="wrap">
+    <span class="eyebrow reveal">Naš tim</span>
+    <h2 class="section-title reveal">Ljudi iza svakog sendviča</h2>
+    <p class="section-sub reveal">
+      <!-- PLACEHOLDER: potvrđeno je samo ime vlasnika (zvanični registar). Ostale kartice su predlošci — zamijeniti pravim imenima, pozicijama i fotografijama članova tima. -->
+      Osnivač je potvrđen iz zvaničnog registra firme. Ostale kartice su predlošci za dodatne članove tima.
+    </p>
+    <div class="team-grid">
+      <div class="team-card reveal">
+        <div class="avatar">LM</div>
+        <h4>Luka Maletić</h4>
+        <div class="team-role">Osnivač i vlasnik</div>
+        <p>Pokrenuo je Sandwich Box 2025. godine sa idejom da Bijeljina dobije svoju "kuću najboljih sendviča".</p>
+      </div>
+      <!-- PLACEHOLDER kartica — zamijeniti imenom, pozicijom i fotografijom -->
+      <div class="team-card reveal">
+        <div class="avatar">??</div>
+        <h4>[Ime Prezime]</h4>
+        <div class="team-role">[Pozicija — npr. Glavni kuhar]</div>
+        <p>[Kratka biografija člana tima — dodati kada podaci budu dostupni.]</p>
+      </div>
+      <!-- PLACEHOLDER kartica — zamijeniti imenom, pozicijom i fotografijom -->
+      <div class="team-card reveal">
+        <div class="avatar">??</div>
+        <h4>[Ime Prezime]</h4>
+        <div class="team-role">[Pozicija — npr. Menadžer smjene]</div>
+        <p>[Kratka biografija člana tima — dodati kada podaci budu dostupni.]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALERIJA ================= -->
+<section class="gallery" id="galerija">
+  <div class="wrap">
+    <span class="eyebrow reveal">Galerija</span>
+    <h2 class="section-title reveal">Pogledaj šta spremamo</h2>
+    <p class="section-sub reveal">
+      <!-- PLACEHOLDER: g1, g3 i g5 su stvarne fotografije preuzete sa zvanične Glovo stranice restorana (isti sendviči koje prave svaki dan). g2 i g4 (enterijer/salate) su besplatne Unsplash fotografije jer stvarne fotografije lokala nisu bile javno dostupne — zamijeniti pravim fotografijama lokala kad budu dostupne. -->
+      Prve, treće i pete fotografije su stvarni sendviči iz naše kuhinje. Enterijer je reprezentativna fotografija do postavljanja pravih snimaka lokala.
+    </p>
+    <div class="gallery-grid">
+      <a class="g1" href="https://glovo.dhmedia.io/image/stores-glovo/stores/b8531f29c89321674e24faf7ffdaafb7ecebc9d94d7ef24a740e2100e1afd77b?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaWxsIiwid2lkdGgiOjEyODAsImhlaWdodCI6NDAwfX1d" target="_blank" rel="noopener">
+        <img src="https://glovo.dhmedia.io/image/stores-glovo/stores/b8531f29c89321674e24faf7ffdaafb7ecebc9d94d7ef24a740e2100e1afd77b?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaWxsIiwid2lkdGgiOjcwMCwiaGVpZ2h0Ijo3MDB9fV0=" alt="Sendviči iz naše kuhinje">
+      </a>
+      <a href="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=500&q=75" alt="Enterijer">
+      </a>
+      <a href="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/9797ffa3-9737-48f7-a292-813fdcb96096.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NjAwLCJoZWlnaHQiOjYwMH19XQ==" target="_blank" rel="noopener">
+        <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/9797ffa3-9737-48f7-a292-813fdcb96096.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NTAwLCJoZWlnaHQiOjUwMH19XQ==" alt="Nutela-plazma sendvič">
+      </a>
+      <a class="g4" href="https://images.unsplash.com/photo-1600335895229-6e75511892c8?w=1200&q=80" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1600335895229-6e75511892c8?w=900&q=75" alt="Svježe salate">
+      </a>
+      <a href="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217166/d41039b1-9a6d-42c1-8eac-65b8758e85a3.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NjAwLCJoZWlnaHQiOjYwMH19XQ==" target="_blank" rel="noopener">
+        <img src="https://glovo.dhmedia.io/image/global-menu-service/GV_BA/vendor/850262/PRODUCT/41411217166/d41039b1-9a6d-42c1-8eac-65b8758e85a3.jpg?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6NTAwLCJoZWlnaHQiOjUwMH19XQ==" alt="Čvarkov sendvič">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RECENZIJE ================= -->
+<section class="reviews" id="recenzije">
+  <div class="wrap">
+    <span class="eyebrow reveal">Iskustva kupaca</span>
+    <h2 class="section-title reveal">Šta kažu naši gosti</h2>
+    <p class="section-sub reveal">
+      <!-- PLACEHOLDER: nije bilo moguće javno preuzeti stvarne tekstove recenzija (Google/Instagram komentari nisu bili dostupni pretragom). Recenzije ispod su primjeri formata — zamijeniti stvarnim citatima kupaca. -->
+      Prosječna ocjena na Glovu je 99% pozitivnih porudžbina. Recenzije ispod su primjer prikaza — zamijeniti stvarnim citatima.
+    </p>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"[Placeholder recenzija — unijeti stvaran citat kupca sa Googlea ili Instagrama.]"</p>
+        <div class="reviewer">
+          <div class="avatar">AB</div>
+          <div><b>[Ime kupca]</b><span>Google recenzija</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"[Placeholder recenzija — unijeti stvaran citat kupca sa Googlea ili Instagrama.]"</p>
+        <div class="reviewer">
+          <div class="avatar">MK</div>
+          <div><b>[Ime kupca]</b><span>Glovo recenzija</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"[Placeholder recenzija — unijeti stvaran citat kupca sa Googlea ili Instagrama.]"</p>
+        <div class="reviewer">
+          <div class="avatar">SJ</div>
+          <div><b>[Ime kupca]</b><span>Instagram komentar</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOKACIJA ================= -->
+<section class="location" id="lokacija">
+  <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1200 56" preserveAspectRatio="none"><path d="M0,28 C300,56 900,0 1200,28 L1200,56 L0,56 Z" fill="#241a15"/></svg></div>
+  <div class="wrap">
+    <span class="eyebrow reveal">Lokacija</span>
+    <h2 class="section-title reveal" style="color:#fff;">Nađi nas u centru Bijeljine</h2>
+    <div class="loc-grid">
+      <div class="loc-info reveal">
+        <div class="loc-item">
+          <div class="loc-icon">📍</div>
+          <div><h4>Adresa</h4><p>Zmaj Jovina 5-38, 76300 Bijeljina, Bosna i Hercegovina</p></div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon">🕒</div>
+          <div>
+            <h4>Radno vrijeme</h4>
+            <!-- PLACEHOLDER: radno vrijeme nije javno potvrđeno (nema zvaničnog izvora). Vremena ispod su procjena za ovaj tip objekta — OBAVEZNO potvrditi sa vlasnikom prije objave. -->
+            <p>Ponedjeljak – Subota: <em>08:00 – 22:00</em><br>Nedjelja: <em>Ne radimo</em></p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon">🛵</div>
+          <div><h4>Dostava</h4><p>Dostupna za cijelu Bijeljinu.</p></div>
+        </div>
+      </div>
+      <iframe class="map-embed reveal" src="https://www.google.com/maps?q=Zmaj+Jovina+5-38,+Bijeljina&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa lokacije Sandwich Box Bijeljina"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ================= KONTAKT ================= -->
+<section class="contact" id="kontakt">
+  <div class="wave-divider" aria-hidden="true"><svg viewBox="0 0 1200 56" preserveAspectRatio="none"><path d="M0,28 C300,0 900,56 1200,28 L1200,56 L0,56 Z" fill="#faf3e8"/></svg></div>
+  <div class="wrap">
+    <span class="eyebrow reveal">Kontakt</span>
+    <h2 class="section-title reveal">Pozovi nas i naruči</h2>
+    <p class="section-sub reveal">Porudžbine primamo isključivo telefonom — javi nam se za porudžbine, ketering upite ili bilo koje pitanje.</p>
+    <div class="contact-cards">
+      <a class="contact-card reveal" href="tel:+38765911271">
+        <div class="loc-icon">📞</div>
+        <div><b>065 911 271</b><span>Pozovi i naruči</span></div>
+      </a>
+      <!-- PLACEHOLDER: email nije javno potvrđen — pretpostavljen po konvenciji Instagram handle-a. Zamijeniti pravim ako vlasnik dostavi drugačiji. -->
+      <a class="contact-card reveal" href="mailto:sandwichbox.bn@gmail.com">
+        <div class="loc-icon">✉️</div>
+        <div><b>sandwichbox.bn@gmail.com</b><span>Email (pretpostavljen — potvrditi)</span></div>
+      </a>
+      <a class="contact-card reveal" href="https://www.instagram.com/sandwichbox.bn/" target="_blank" rel="noopener">
+        <div class="loc-icon">📸</div>
+        <div><b>@sandwichbox.bn</b><span>Instagram — 2000+ pratilaca</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img class="logo-img" src="https://glovo.dhmedia.io/image/customer-assets-glovo/store_logos/e15991bc931d39f61985deb7f7f566d28ec3c19d32930e010d8a8bcb73f42ca8?t=W3sicmVzaXplIjp7IndpZHRoIjoyNTYsImhlaWdodCI6MjU2fX1d" alt="Sandwich Box logo">Sandwich Box</div>
+        <p>Kuća najboljih sendviča u gradu. Svježe pripremljeni sendviči, tortilje i salate u centru Bijeljine — dostupno za dostavu ili preuzimanje.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/sandwichbox.bn/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="tel:+38765911271" aria-label="Telefon">☎</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigacija</h4>
+        <ul>
+          <li><a href="#meni">Meni</a></li>
+          <li><a href="#o-nama">O nama</a></li>
+          <li><a href="#tim">Tim</a></li>
+          <li><a href="#galerija">Galerija</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Kontakt</h4>
+        <ul>
+          <li>Zmaj Jovina 5-38, Bijeljina</li>
+          <li>065 911 271</li>
+          <li>sandwichbox.bn@gmail.com</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Radno vrijeme</h4>
+        <ul>
+          <li>Pon – Sub: 08:00 – 22:00</li>
+          <li>Nedjelja: Ne radimo</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Sandwich Box Bijeljina. Sva prava zadržana.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="call-float" href="tel:+38765911271" aria-label="Pozovi i naruči">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.24.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+</a>
+
+<script>
+  // Header scroll shadow
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // Mobile nav toggle
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Menu category filter
+  const tabs = document.querySelectorAll('.menu-tab');
+  const cards = document.querySelectorAll('.menu-card');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const filter = tab.dataset.filter;
+      cards.forEach(card => {
+        const cats = card.dataset.cat.split(' ');
+        card.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
+      });
+    });
+  });
+
+  // Scroll reveal animation
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach(el => io.observe(el));
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
